@@ -121,8 +121,9 @@ const rowLarge = project ? await Promise.all(media[project].images.map((img) => 
                           {t.work.play}
                         </a>
                       )}
-                      <a href={href} aria-label={`${t.work.view}: ${p.name}`}>
-                        {t.work.view}
+                      {/* the game's name is in the link text (hidden), so "Read more" says what it opens */}
+                      <a href={href}>
+                        {t.work.view}<span class="visually-hidden">: {p.name}</span>
                       </a>
                     </p>
                   </div>
