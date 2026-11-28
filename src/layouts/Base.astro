@@ -51,7 +51,9 @@ const share = shareSrc
   : undefined;
 const shareImage = share
   ? { url: new URL(share.src, site).href, width: 1200, height: 630, alt: pp!.name }
-  : { url: new URL('/og.jpg', site).href, width: 1200, height: 630, alt: 'Luuk Noverraz' };
+  : // the home page's business card in this language; remake public/og/<lang>.jpg
+    // (a 1200×630 screenshot of the home page) whenever the card changes
+    { url: new URL(`/og/${lang}.jpg`, site).href, width: 1200, height: 630, alt: 'Luuk Noverraz' };
 
 
 const jsonLd = {
