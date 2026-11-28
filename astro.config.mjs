@@ -43,6 +43,14 @@ const archiveFolders = {
 export default defineConfig({
   site: 'https://luuknoverraz.nl',
   trailingSlash: 'always',
+  // Project pages of the previous site that are gone now: old links and search
+  // results land on the work list instead of the 404 page.
+  redirects: {
+    '/de-streng/': '/#work',
+    '/magmaroni/': '/#work',
+    '/en/de-streng/': '/en/#work',
+    '/en/magmaroni/': '/en/#work',
+  },
   integrations: [
     // Lists every page for search engines; the per-page <link rel="alternate">
     // tags carry the NL/EN pairing.
