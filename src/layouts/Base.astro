@@ -111,6 +111,10 @@ const jsonLd = {
     <meta name="theme-color" content="#efede8" />
 
     {!notFound && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+
+    {/* Visitor stats on noverraz.goatcounter.com: no cookies, nothing personal stored,
+        and it doesn't count visits from localhost. */}
+    <script is:inline data-goatcounter="https://noverraz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   </head>
 
   <body>

@@ -65,6 +65,11 @@ export default defineConfig({
   devToolbar: { enabled: false },
   // Emits a strict Content-Security-Policy <meta> tag with hashes for every inline script/style.
   security: {
-    csp: true,
+    csp: {
+      // the site's own scripts, plus GoatCounter's counter (visitor stats, no cookies)
+      scriptDirective: {
+        resources: ["'self'", 'https://gc.zgo.at'],
+      },
+    },
   },
 });
