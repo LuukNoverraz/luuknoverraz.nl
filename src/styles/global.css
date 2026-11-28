@@ -792,9 +792,16 @@ a:hover {
 }
 
 /* Portrait frame; while there is no photo it shows as a dashed outline. */
+/* no photo yet: the text takes the whole width */
+.about-body--text-only {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .about-photo {
   aspect-ratio: 4 / 5;
-  border: 1px dashed var(--muted);
+  inline-size: 100%;
+  block-size: auto;
+  object-fit: cover;
 }
 
 .about-text {

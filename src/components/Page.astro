@@ -15,6 +15,9 @@ const { lang, project } = Astro.props;
 const t = copy[lang];
 const ext = { target: '_blank', rel: 'noopener' };
 const hasWork = projectSlugs.length > 0;
+// The photo beside About me. Until there is one, About me is text only; to add it,
+// import it here (e.g. `import aboutPhoto from '../assets/luuk.jpg'`) instead of this line.
+const aboutPhoto: ImageMetadata | undefined = undefined;
 const posterWidths = (w: number) => [480, 854, 1280].filter((x) => x < w).concat(w);
 // Top image of a project page: a large screenshot when there is one, else the cover.
 const hero = project ? (media[project].hero ?? media[project].poster) : undefined;
@@ -175,9 +178,18 @@ const rowLarge = project ? await Promise.all(media[project].images.map((img) => 
 
         <section class="section about" id="about" aria-labelledby="about-title">
           <h2 class="section-title" id="about-title">{t.about.title}</h2>
-          <div class="about-body">
-            {/* Placeholder until there is a photo: an empty frame at the size it will take. */}
-            <div class="about-photo" aria-hidden="true"></div>
+          <div class:list={['about-body', !aboutPhoto && 'about-body--text-only']}>
+            {aboutPhoto && (
+              <Picture
+                class="about-photo"
+                src={aboutPhoto}
+                formats={['avif', 'webp']}
+                widths={[240, 480]}
+                sizes="15rem"
+                alt="Luuk Noverraz"
+                loading="lazy"
+              />
+            )}
             <div class="about-text">
               {t.about.paragraphs.length > 0 ? (
                 t.about.paragraphs.map((text) => <p set:html={externalLinks(text.replaceAll('%base%', base(lang)))} />)
