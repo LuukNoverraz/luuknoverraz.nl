@@ -350,7 +350,7 @@ export const copy: Record<Lang, Copy> = {
       editions: {
         2026: 'Een visitekaartje, in zeven talen.',
         2023: 'Een witte balk met mijn gezicht als logo, en game developer, front-end developer en video editor in vette hoofdletters.',
-        '2023-game': 'Mijn portfolio uit het eerste jaar CMD, als game: loop als een kleine 3D-versie van mezelf over de eilanden en open de projecten. Gemaakt in Godot; je hebt een toetsenbord nodig.',
+        '2023-game': 'Mijn portfolio uit het eerste jaar CMD, als game: loop als een kleine 3D-versie van mezelf over de eilanden en open de projecten. Gemaakt in Godot; speel met je toetsenbord of, op je telefoon, met touch.',
         2022: 'Donkerblauw, een grote naam in zware hoofdletters en een LN-logo.',
         2021: 'Donker, met het LN-logo, een menubalk in geel, blauw en roze en een Over mij die ik op mijn zeventiende schreef.',
         2020: 'Paarse golven, een foto in een cirkel en een grote pijl naar beneden.',
@@ -619,7 +619,7 @@ export const copy: Record<Lang, Copy> = {
       editions: {
         2026: 'A business card, in seven languages.',
         2023: 'A white bar with my face as the logo, and game developer, front-end developer and video editor in bold capitals.',
-        '2023-game': 'My portfolio from my first year of Communication and Multimedia Design, as a game: walk across the islands as a little 3D version of me and open the projects. Made in Godot; you need a keyboard.',
+        '2023-game': 'My portfolio from my first year of Communication and Multimedia Design, as a game: walk across the islands as a little 3D version of me and open the projects. Made in Godot; play with a keyboard, or by touch on a phone.',
         2022: 'Dark blue, a big name in heavy capitals, and an LN logo.',
         2021: 'Dark, with the LN logo, a menu bar in yellow, blue and pink, and an About me I wrote at seventeen.',
         2020: 'Purple waves, a photo in a circle and a big arrow pointing down.',
@@ -888,7 +888,7 @@ export const copy: Record<Lang, Copy> = {
       editions: {
         2026: 'Eine Visitenkarte, in sieben Sprachen.',
         2023: 'Ein weißer Balken mit meinem Gesicht als Logo, dazu Game Developer, Front-end Developer und Video Editor in fetten Großbuchstaben.',
-        '2023-game': 'Mein Portfolio aus dem ersten Jahr Communication and Multimedia Design, als Spiel: Lauf als kleine 3D-Version von mir über die Inseln und öffne die Projekte. Mit Godot gemacht; du brauchst eine Tastatur.',
+        '2023-game': 'Mein Portfolio aus dem ersten Jahr Communication and Multimedia Design, als Spiel: Lauf als kleine 3D-Version von mir über die Inseln und öffne die Projekte. Mit Godot gemacht; spielbar mit Tastatur oder per Touch auf dem Handy.',
         2022: 'Dunkelblau, ein großer Name in schweren Großbuchstaben und ein LN-Logo.',
         2021: 'Dunkel, mit dem LN-Logo, einer Menüleiste in Gelb, Blau und Rosa und einem Über mich, das ich mit siebzehn geschrieben habe.',
         2020: 'Lila Wellen, ein Foto in einem Kreis und ein großer Pfeil nach unten.',
@@ -1160,7 +1160,7 @@ export const copy: Record<Lang, Copy> = {
       editions: {
         2026: 'Une carte de visite, en sept langues.',
         2023: 'Une barre blanche avec mon visage en logo, et game developer, front-end developer et video editor en grosses capitales.',
-        '2023-game': 'Mon portfolio de première année en Communication and Multimedia Design, sous forme de jeu : parcourez les îles dans la peau d’un petit moi en 3D et ouvrez les projets. Fait avec Godot ; il faut un clavier.',
+        '2023-game': 'Mon portfolio de première année en Communication and Multimedia Design, sous forme de jeu : parcourez les îles dans la peau d’un petit moi en 3D et ouvrez les projets. Fait avec Godot ; se joue au clavier, ou au doigt sur un téléphone.',
         2022: 'Du bleu nuit, un grand nom en capitales épaisses et un logo LN.',
         2021: 'Sombre, avec le logo LN, une barre de menu jaune, bleue et rose, et un À propos écrit à dix-sept ans.',
         2020: 'Des vagues violettes, une photo dans un cercle et une grande flèche vers le bas.',
@@ -1431,7 +1431,7 @@ export const copy: Record<Lang, Copy> = {
       editions: {
         2026: 'Una tarjeta de visita, en siete idiomas.',
         2023: 'Una barra blanca con mi cara como logo, y game developer, front-end developer y video editor en mayúsculas gruesas.',
-        '2023-game': 'Mi portfolio del primer año de Communication and Multimedia Design, convertido en juego: recorre las islas como una pequeña versión en 3D de mí y abre los proyectos. Hecho con Godot; necesitas un teclado.',
+        '2023-game': 'Mi portfolio del primer año de Communication and Multimedia Design, convertido en juego: recorre las islas como una pequeña versión en 3D de mí y abre los proyectos. Hecho con Godot; se juega con teclado o, en el móvil, con el dedo.',
         2022: 'Azul oscuro, un nombre grande en mayúsculas gruesas y un logo LN.',
         2021: 'Oscuro, con el logo LN, una barra de menú en amarillo, azul y rosa, y un Sobre mí que escribí con diecisiete años.',
         2020: 'Olas moradas, una foto en un círculo y una gran flecha hacia abajo.',
@@ -1702,7 +1702,7 @@ export const copy: Record<Lang, Copy> = {
       editions: {
         2026: '名刺のデザインで、7つの言語に対応。',
         2023: '白いバーに自分の顔のロゴ、太い大文字で「game developer / front-end developer / video editor」。',
-        '2023-game': 'Communication and Multimedia Design 1年目のポートフォリオを、ゲームにしたもの。小さな3Dの私になって島を歩き回り、作品を開いていきます。Godot 製で、キーボードが必要です。',
+        '2023-game': 'Communication and Multimedia Design 1年目のポートフォリオを、ゲームにしたもの。小さな3Dの私になって島を歩き回り、作品を開いていきます。Godot 製で、キーボードでもスマートフォンのタッチ操作でも遊べます。',
         2022: 'ダークブルーの背景に、太い大文字の大きな名前と LN のロゴ。',
         2021: 'ダークな背景に LN のロゴ、黄・青・ピンクのメニューバー、17歳のときに書いた自己紹介。',
         2020: '紫の波、円の中の写真、下向きの大きな矢印。',
@@ -1973,7 +1973,7 @@ export const copy: Record<Lang, Copy> = {
       editions: {
         2026: '一张名片，支持七种语言。',
         2023: '白色顶栏，用我的脸做标志，粗体大写写着 game developer / front-end developer / video editor。',
-        '2023-game': '我在 Communication and Multimedia Design 第一年的作品集，做成了一款游戏：扮演一个小小的 3D 版的我，在岛屿之间走动，打开各个项目。用 Godot 制作，需要键盘。',
+        '2023-game': '我在 Communication and Multimedia Design 第一年的作品集，做成了一款游戏：扮演一个小小的 3D 版的我，在岛屿之间走动，打开各个项目。用 Godot 制作，可以用键盘玩，也可以在手机上用触屏玩。',
         2022: '深蓝色背景，粗重大写的大名字，还有一个 LN 标志。',
         2021: '深色背景，LN 标志，黄、蓝、粉三色的菜单栏，还有一段我十七岁时写的自我介绍。',
         2020: '紫色波浪，圆形里的照片，还有一个向下的大箭头。',

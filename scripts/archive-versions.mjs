@@ -140,7 +140,12 @@ header {
   padding: 0.65rem clamp(1rem, 4vw, 3rem); border-bottom: 1px solid #d6d2cb;
   font: 15px/1.4 mincho, 'Hiragino Mincho ProN', 'Yu Mincho', Georgia, serif; letter-spacing: 0.08em;
 }
-a { color: inherit; text-decoration: none; justify-self: start; }
+a { color: inherit; text-decoration: none; justify-self: start; white-space: nowrap; }
+/* phones: Back on the left, the title right-aligned beside it, both on one line */
+@media (max-width: 520px) {
+  header { grid-template-columns: auto 1fr; padding-inline: 1rem; }
+  header > span { justify-self: end; text-align: right; }
+}
 a:hover, a:focus-visible { color: #ce2a29; }
 a:focus-visible { outline: 2px solid #ce2a29; outline-offset: 3px; }
 .year { color: #ce2a29; }
