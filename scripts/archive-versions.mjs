@@ -3,7 +3,8 @@
 // predev and prebuild), so they work in both. That folder is git-ignored: the
 // files are read from the commit that was live at the time, never committed.
 //
-// Versions come either from this repository's own history or from the separate
+// Versions come from this repository's own history, from files committed in it
+// (museum-games/, for a version that was a game), or from the separate
 // repositories the older sites lived in. Those are cloned (history only, no
 // working files) into the git-ignored .archive-sources/ folder the first time.
 // They are private: locally your own GitHub login is used, and in the deploy
@@ -21,7 +22,7 @@
 // (fetch-depth: 0) for the versions from this repository.
 
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, posix } from 'node:path';
 
 const github = (name) => `https://github.com/LuukNoverraz/${name}.git`;
@@ -29,6 +30,10 @@ const github = (name) => `https://github.com/LuukNoverraz/${name}.git`;
 const versions = [
   // from this repository's history
   { year: '2023', commit: 'ab8ad59', skip: ['CNAME', 'LICENSE', '.gitattributes'] },
+  // committed in this repository: my first-year CMD portfolio as a game (May 2023),
+  // ported from Godot 4.0 to Godot 4.8 and exported for the web (single-threaded,
+  // so it needs no special server headers)
+  { year: '2023-game', label: '2023', game: true, local: 'museum-games/2023-game', skip: [] },
   // yourMokum was a separate project hosted next to the site; nothing linked to it.
   // downloadable/ held two old CVs.
   { year: '2022', commit: '251d614', skip: ['yourMokum/', 'CNAME', 'downloadable/'] },
@@ -109,22 +114,22 @@ const fixHtml = (html) =>
 
 // The bar's words in each language of the site, and where each language's museum is.
 const labels = {
-  nl: ['Portfoliomuseum', 'Terug', '/museum/'],
-  en: ['Portfolio museum', 'Back', '/en/museum/'],
-  de: ['Portfolio-Museum', 'Zurück', '/de/museum/'],
-  fr: ['Musée du portfolio', 'Retour', '/fr/museum/'],
-  es: ['Museo del portfolio', 'Volver', '/es/museum/'],
-  ja: ['ポートフォリオ博物館', '戻る', '/ja/museum/'],
-  zh: ['作品集博物馆', '返回', '/zh/museum/'],
+  nl: ['Portfoliomuseum', 'Terug', '/museum/', 'game'],
+  en: ['Portfolio museum', 'Back', '/en/museum/', 'game'],
+  de: ['Portfolio-Museum', 'Zurück', '/de/museum/', 'Spiel'],
+  fr: ['Musée du portfolio', 'Retour', '/fr/museum/', 'jeu'],
+  es: ['Museo del portfolio', 'Volver', '/es/museum/', 'juego'],
+  ja: ['ポートフォリオ博物館', '戻る', '/ja/museum/', 'ゲーム'],
+  zh: ['作品集博物馆', '返回', '/zh/museum/', '游戏'],
 };
 
-const frame = (year) => `<!doctype html>
+const frame = (year, { label = year, game = false } = {}) => `<!doctype html>
 <html lang="nl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Portfolio museum: ${year}</title>
+<title>Portfolio museum: ${label}</title>
 <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
 <style>
 @font-face { font-family: mincho; src: url(/fonts/ShipporiMincho-Medium.woff2) format('woff2'); font-display: swap; }
@@ -150,9 +155,9 @@ iframe { display: block; width: 100%; height: 100%; border: 0; background: #fff;
 <body>
 <header>
   <a id="back" href="/museum/"><span aria-hidden="true">←</span> <span id="back-label">Terug</span></a>
-  <span><span id="title">Portfoliomuseum</span> · <span class="year">${year}</span></span>
+  <span><span id="title">Portfoliomuseum</span> · <span class="year">${label}${game ? ' · <span id="kind">game</span>' : ''}</span></span>
 </header>
-<iframe src="site/" title="Luuk Noverraz, ${year}"></iframe>
+<iframe src="site/" title="Luuk Noverraz, ${label}"${game ? ' allow="fullscreen; autoplay"' : ''}></iframe>
 <script>
 (function () {
   var labels = ${JSON.stringify(labels)};
@@ -176,7 +181,15 @@ iframe { display: block; width: 100%; height: 100%; border: 0; background: #fff;
   document.getElementById('title').textContent = l[0];
   document.getElementById('back-label').textContent = l[1];
   document.getElementById('back').href = back || l[2];
-  document.title = l[0] + ': ${year}';
+  document.title = l[0] + ': ${label}';
+  var kind = document.getElementById('kind');
+  if (kind) {
+    kind.textContent = l[3];
+    document.title += ' · ' + l[3];
+  }
+  // a game takes the keyboard straight away, without a click into it first
+  var frameEl = document.querySelector('iframe');
+  if (kind) frameEl.addEventListener('load', function () { frameEl.focus(); });
 })();
 </script>
 </body>
@@ -184,7 +197,7 @@ iframe { display: block; width: 100%; height: 100%; border: 0; background: #fff;
 `;
 
 let total = 0;
-for (const { year, repo, commit, skip, repair } of versions) {
+for (const { year, label, game, local, repo, commit, skip, repair } of versions) {
   const root = join('public', 'museum', year);
   rmSync(root, { recursive: true, force: true });
 
@@ -192,9 +205,11 @@ for (const { year, repo, commit, skip, repair } of versions) {
   let files;
   try {
     from = source(repo);
-    files = run([...from, 'ls-tree', '-r', '-z', '--name-only', commit])
-      .toString()
-      .split('\0')
+    files = (local
+      ? readdirSync(local, { recursive: true, withFileTypes: true })
+          .filter((e) => e.isFile())
+          .map((e) => posix.join(posix.relative(local, e.parentPath.replaceAll('\\', '/')), e.name))
+      : run([...from, 'ls-tree', '-r', '-z', '--name-only', commit]).toString().split('\0'))
       .filter((f) => f && !skip.some((s) => f === s || f.startsWith(s)) && !f.endsWith('.DS_Store'));
   } catch (err) {
     console.warn(`archive: skipped ${year} (${repo ?? commit}): ${String(err.stderr || err.message).trim().split('\n')[0]}`);
@@ -204,7 +219,7 @@ for (const { year, repo, commit, skip, repair } of versions) {
   folders.add(''); // the version's own root
 
   for (const file of files) {
-    let data = run([...from, 'cat-file', 'blob', `${commit}:${file}`]);
+    let data = local ? readFileSync(join(local, file)) : run([...from, 'cat-file', 'blob', `${commit}:${file}`]);
     if (file.endsWith('.html')) data = Buffer.from(slashFolderLinks(fixHtml(data.toString('utf8')), file, folders), 'utf8');
     if (repair && /\.(html|css|js)$/.test(file)) data = Buffer.from(repair(file, data.toString('utf8')), 'utf8');
     const out = join(root, 'site', file);
@@ -212,7 +227,7 @@ for (const { year, repo, commit, skip, repair } of versions) {
     writeFileSync(out, data);
     total += data.length;
   }
-  writeFileSync(join(root, 'index.html'), frame(year));
-  console.log(`archive: ${year} (${repo ? repo.split('/').pop().replace('.git', '') : commit}) -> ${root}/, ${files.length} files`);
+  writeFileSync(join(root, 'index.html'), frame(year, { label, game }));
+  console.log(`archive: ${year} (${local ?? (repo ? repo.split('/').pop().replace('.git', '') : commit)}) -> ${root}/, ${files.length} files`);
 }
 console.log(`archive: ${(total / 1048576).toFixed(1)} MB in total`);

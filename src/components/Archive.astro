@@ -1,5 +1,5 @@
 ---
-// Earlier versions of this site, reached through "2016" in the footer.
+// Earlier versions of this site, reached through the years ("2017–…") in the footer.
 import { existsSync } from 'node:fs';
 import { Picture } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
@@ -7,6 +7,7 @@ import Base from '../layouts/Base.astro';
 import { base, copy, type Lang } from '../content';
 import shot2026 from '../assets/archive/2026.jpg';
 import shot2023 from '../assets/archive/2023.jpg';
+import shot2023Game from '../assets/archive/2023-game.jpg';
 import shot2022 from '../assets/archive/2022.jpg';
 import shot2021 from '../assets/archive/2021.jpg';
 import shot2020 from '../assets/archive/2020.jpg';
@@ -25,9 +26,12 @@ const repo = 'https://github.com/LuukNoverraz/luuknoverraz.nl';
 // Newest first. `visit` is where the version can be opened: older versions are
 // published from git history by scripts/archive-versions.mjs at build time.
 // `code` is left out for the 2017-2021 versions: their repositories are private.
-const all: { year: string; shot: ImageMetadata; code?: string; visit?: string }[] = [
+// `game` marks the version that is a game (my first-year portfolio, made in Godot):
+// its heading reads "2023 · game" and its text sits under its own key.
+const all: { year: string; key?: string; game?: boolean; shot: ImageMetadata; code?: string; visit?: string }[] = [
   { year: '2026', shot: shot2026, code: repo },
   { year: '2023', shot: shot2023, code: `${repo}/tree/ab8ad59`, visit: '/museum/2023/' },
+  { year: '2023', key: '2023-game', game: true, shot: shot2023Game, visit: '/museum/2023-game/' },
   { year: '2022', shot: shot2022, code: `${repo}/tree/251d614`, visit: '/museum/2022/' },
   { year: '2021', shot: shot2021, visit: '/museum/2021/' },
   { year: '2020', shot: shot2020, visit: '/museum/2020/' },
@@ -78,8 +82,8 @@ const editions = all.map((e) => ({
               </div>
             )}
             <div class="edition-text">
-              <h2>{e.year}</h2>
-              <p>{t.archive.editions[e.year]}</p>
+              <h2>{e.year}{e.game && ` · ${t.archive.game}`}</h2>
+              <p>{t.archive.editions[e.key ?? e.year]}</p>
               <p class="edition-links">
                 {e.visit && <a href={e.visit}>{t.archive.visit}</a>}
                 {e.code && (
