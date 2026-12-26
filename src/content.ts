@@ -149,11 +149,11 @@ export const copy: Record<Lang, Copy> = {
         slogan: 'Firstperson-parkour om uit de reïncarnatiecyclus te ontsnappen',
         duration: 'mei 2024 · 4 dagen',
         role: 'Solo: spel, art, assets en muziek',
-        tools: 'Godot',
+        tools: 'Godot, Three.js',
         link: 'https://noverraz.itch.io/gnostic-death-experience',
         paragraphs: [
           'Je bent dood en het licht komt je halen. Ren, buk en dash naar de uitgang voordat het je inhaalt en je terugstuurt voor een volgend leven. Het is een firstperson-parkourgame, gemaakt om te speedrunnen, in een low-poly stijl uit het PlayStation-tijdperk.',
-          'Ik heb het in vier dagen gemaakt voor <a href="https://itch.io/jam/speedjam5">SpeedJam #5</a>, in mijn eentje, inclusief alle art, de 3D-assets en de muziek. Ik werk nu aan een remake voor het web en Discord.',
+          'Ik heb het in vier dagen gemaakt voor <a href="https://itch.io/jam/speedjam5">SpeedJam #5</a>, in mijn eentje, inclusief alle art, de 3D-assets en de muziek. De webversie heb ik later opnieuw opgebouwd in Three.js; die speel je gewoon in je browser.',
         ],
       },
       'sheep-keep': {
@@ -292,14 +292,14 @@ export const copy: Record<Lang, Copy> = {
       },
       'sumo-shooters': {
         name: 'Sumo Shooters',
-        slogan: 'Een mobiele game voor twee spelers die biljart met sumo mixt',
+        slogan: 'Een game voor één of twee spelers die biljart met sumo mixt',
         duration: '2020',
         role: 'Solo',
         tools: 'Unity',
         link: 'https://luuknoverraz.itch.io/sumo-shooters',
         paragraphs: [
-          'Twee spelers delen één telefoon en schieten hun sumoballen als bij biljart op elkaar af. Wie de ander als eerste vijf keer van het speelveld stoot, wint.',
-          'Power-upkristallen op het veld geven je tijdelijk een voordeel, er zijn meerdere arena’s om in te vechten, en je kiest je eigen kleuren. De game draait op Android en Windows.',
+          'Twee spelers delen één scherm en schieten hun sumoballen als bij biljart op elkaar af. Is er niemand in de buurt, dan speel je tegen de computer. Wie de ander als eerste vijf keer van het speelveld stoot, wint.',
+          'Power-upkristallen op het veld geven je tijdelijk een voordeel, er zijn meerdere arena’s om in te vechten, en je kiest je eigen kleuren. Je speelt de game in de browser of op Android, Windows, Mac en Linux.',
         ],
       },
       'besyes': {
@@ -418,11 +418,11 @@ export const copy: Record<Lang, Copy> = {
         slogan: 'First-person parkour out of the reincarnation cycle',
         duration: 'May 2024 · 4 days',
         role: 'Solo: game, art, assets and music',
-        tools: 'Godot',
+        tools: 'Godot, Three.js',
         link: 'https://noverraz.itch.io/gnostic-death-experience',
         paragraphs: [
           'You have died and the light is coming for you. Sprint, crouch and dash your way out before it catches up and sends you back for another life. It is a first-person parkour game built for speedrunning, in a low-poly style from the PlayStation era.',
-          'I made it in four days for <a href="https://itch.io/jam/speedjam5">SpeedJam #5</a>, on my own, including all the art, the 3D assets and the music. I am now working on a remake for the web and Discord.',
+          'I made it in four days for <a href="https://itch.io/jam/speedjam5">SpeedJam #5</a>, on my own, including all the art, the 3D assets and the music. I later rebuilt the web version in Three.js, and you can play it right in your browser.',
         ],
       },
       'sheep-keep': {
@@ -561,14 +561,14 @@ export const copy: Record<Lang, Copy> = {
       },
       'sumo-shooters': {
         name: 'Sumo Shooters',
-        slogan: 'A two-player mobile game that mixes billiards with sumo',
+        slogan: 'A game for one or two players that mixes billiards with sumo',
         duration: '2020',
         role: 'Solo',
         tools: 'Unity',
         link: 'https://luuknoverraz.itch.io/sumo-shooters',
         paragraphs: [
-          'Two players share one phone and launch their sumo balls at each other, billiards-style. The first to knock the other off the stage five times wins.',
-          'Power-up crystals appear on the field for a temporary edge, there are several stages to fight on, and you can pick your colours. It runs on Android and Windows.',
+          'Two players share one screen and launch their sumo balls at each other, billiards-style. If there is no one around, you can play against the computer. The first to knock the other off the stage five times wins.',
+          'Power-up crystals appear on the field for a temporary edge, there are several stages to fight on, and you can pick your colours. You can play it in the browser or on Android, Windows, Mac and Linux.',
         ],
       },
       'besyes': {
@@ -687,11 +687,11 @@ export const copy: Record<Lang, Copy> = {
         slogan: 'First-Person-Parkour aus dem Kreislauf der Wiedergeburt',
         duration: 'Mai 2024 · 4 Tage',
         role: 'Solo: Spiel, Grafik, Assets und Musik',
-        tools: 'Godot',
+        tools: 'Godot, Three.js',
         link: 'https://noverraz.itch.io/gnostic-death-experience',
         paragraphs: [
           'Du bist gestorben, und das Licht kommt dich holen. Sprinte, ducke dich und dashe hinaus, bevor es dich einholt und für ein weiteres Leben zurückschickt. Es ist ein First-Person-Parkourspiel, gebaut fürs Speedrunning, in einem Low-Poly-Stil der PlayStation-Ära.',
-          'Ich habe es in vier Tagen für den <a href="https://itch.io/jam/speedjam5">SpeedJam #5</a> gemacht, allein, einschließlich aller Grafiken, der 3D-Assets und der Musik. Derzeit arbeite ich an einem Remake für das Web und Discord.',
+          'Ich habe es in vier Tagen für den <a href="https://itch.io/jam/speedjam5">SpeedJam #5</a> gemacht, allein, einschließlich aller Grafiken, der 3D-Assets und der Musik. Die Webversion habe ich später in Three.js neu gebaut; sie läuft direkt im Browser.',
         ],
       },
       'sheep-keep': {
@@ -830,14 +830,14 @@ export const copy: Record<Lang, Copy> = {
       },
       'sumo-shooters': {
         name: 'Sumo Shooters',
-        slogan: 'Ein Handyspiel für zwei, das Billard mit Sumo mischt',
+        slogan: 'Ein Spiel für ein oder zwei Personen, das Billard mit Sumo mischt',
         duration: '2020',
         role: 'Solo',
         tools: 'Unity',
         link: 'https://luuknoverraz.itch.io/sumo-shooters',
         paragraphs: [
-          'Zwei Spieler teilen sich ein Handy und schießen ihre Sumo-Kugeln wie beim Billard aufeinander. Wer den anderen zuerst fünfmal aus der Arena stößt, gewinnt.',
-          'Power-up-Kristalle auf dem Spielfeld verschaffen dir einen kurzen Vorteil, es gibt mehrere Arenen, und du kannst deine Farben wählen. Das Spiel läuft auf Android und Windows.',
+          'Zwei Spieler teilen sich einen Bildschirm und schießen ihre Sumo-Kugeln wie beim Billard aufeinander. Ist niemand da, spielst du gegen den Computer. Wer den anderen zuerst fünfmal aus der Arena stößt, gewinnt.',
+          'Power-up-Kristalle auf dem Spielfeld verschaffen dir einen kurzen Vorteil, es gibt mehrere Arenen, und du kannst deine Farben wählen. Du spielst es im Browser oder auf Android, Windows, Mac und Linux.',
         ],
       },
       'besyes': {
@@ -959,11 +959,11 @@ export const copy: Record<Lang, Copy> = {
         slogan: 'Du parkour à la première personne pour sortir du cycle des réincarnations',
         duration: 'mai 2024 · 4 jours',
         role: 'Solo : jeu, graphismes, assets et musique',
-        tools: 'Godot',
+        tools: 'Godot, Three.js',
         link: 'https://noverraz.itch.io/gnostic-death-experience',
         paragraphs: [
           'Vous êtes mort, et la lumière vient vous chercher. Courez, accroupissez-vous et foncez vers la sortie avant qu’elle ne vous rattrape et ne vous renvoie pour une autre vie. C’est un jeu de parkour à la première personne conçu pour le speedrun, dans un style low-poly de l’époque PlayStation.',
-          'Je l’ai réalisé en quatre jours pour la <a href="https://itch.io/jam/speedjam5">SpeedJam #5</a>, seul, y compris tous les graphismes, les assets 3D et la musique. Je travaille actuellement sur un remake pour le web et Discord.',
+          'Je l’ai réalisé en quatre jours pour la <a href="https://itch.io/jam/speedjam5">SpeedJam #5</a>, seul, y compris tous les graphismes, les assets 3D et la musique. J’ai ensuite reconstruit la version web avec Three.js ; elle se joue directement dans le navigateur.',
         ],
       },
       'sheep-keep': {
@@ -1102,14 +1102,14 @@ export const copy: Record<Lang, Copy> = {
       },
       'sumo-shooters': {
         name: 'Sumo Shooters',
-        slogan: 'Un jeu mobile à deux qui mélange billard et sumo',
+        slogan: 'Un jeu pour un ou deux joueurs qui mélange billard et sumo',
         duration: '2020',
         role: 'Solo',
         tools: 'Unity',
         link: 'https://luuknoverraz.itch.io/sumo-shooters',
         paragraphs: [
-          'Deux joueurs partagent un même téléphone et se lancent leurs boules de sumo dessus, façon billard. Le premier à éjecter l’autre de l’arène cinq fois gagne.',
-          'Des cristaux bonus apparaissent sur le terrain pour un avantage temporaire, il y a plusieurs arènes et vous pouvez choisir vos couleurs. Le jeu tourne sur Android et Windows.',
+          'Deux joueurs partagent un même écran et se lancent leurs boules de sumo dessus, façon billard. S’il n’y a personne dans les parages, vous pouvez affronter l’ordinateur. Le premier à éjecter l’autre de l’arène cinq fois gagne.',
+          'Des cristaux bonus apparaissent sur le terrain pour un avantage temporaire, il y a plusieurs arènes et vous pouvez choisir vos couleurs. Le jeu se joue dans le navigateur ou sur Android, Windows, Mac et Linux.',
         ],
       },
       'besyes': {
@@ -1230,11 +1230,11 @@ export const copy: Record<Lang, Copy> = {
         slogan: 'Parkour en primera persona para salir del ciclo de la reencarnación',
         duration: 'mayo de 2024 · 4 días',
         role: 'En solitario: juego, arte, recursos y música',
-        tools: 'Godot',
+        tools: 'Godot, Three.js',
         link: 'https://noverraz.itch.io/gnostic-death-experience',
         paragraphs: [
           'Has muerto y la luz viene a por ti. Corre, agáchate y lánzate hacia la salida antes de que te alcance y te mande de vuelta a otra vida. Es un juego de parkour en primera persona pensado para el speedrun, con un estilo low-poly de la era PlayStation.',
-          'Lo hice en cuatro días para la <a href="https://itch.io/jam/speedjam5">SpeedJam #5</a>, yo solo, incluidos todo el arte, los recursos 3D y la música. Ahora estoy trabajando en un remake para web y Discord.',
+          'Lo hice en cuatro días para la <a href="https://itch.io/jam/speedjam5">SpeedJam #5</a>, yo solo, incluidos todo el arte, los recursos 3D y la música. Más tarde rehíce la versión web con Three.js, y se puede jugar directamente en el navegador.',
         ],
       },
       'sheep-keep': {
@@ -1373,14 +1373,14 @@ export const copy: Record<Lang, Copy> = {
       },
       'sumo-shooters': {
         name: 'Sumo Shooters',
-        slogan: 'Un juego para móvil de dos jugadores que mezcla billar y sumo',
+        slogan: 'Un juego para uno o dos jugadores que mezcla billar y sumo',
         duration: '2020',
         role: 'En solitario',
         tools: 'Unity',
         link: 'https://luuknoverraz.itch.io/sumo-shooters',
         paragraphs: [
-          'Dos jugadores comparten un mismo móvil y se lanzan sus bolas de sumo al estilo del billar. Gana quien saque primero al otro del escenario cinco veces.',
-          'En el campo aparecen cristales potenciadores que dan una ventaja temporal, hay varios escenarios en los que luchar y puedes elegir tus colores. Funciona en Android y Windows.',
+          'Dos jugadores comparten una misma pantalla y se lanzan sus bolas de sumo al estilo del billar. Si no hay nadie cerca, puedes jugar contra el ordenador. Gana quien saque primero al otro del escenario cinco veces.',
+          'En el campo aparecen cristales potenciadores que dan una ventaja temporal, hay varios escenarios en los que luchar y puedes elegir tus colores. Se juega en el navegador o en Android, Windows, Mac y Linux.',
         ],
       },
       'besyes': {
@@ -1501,11 +1501,11 @@ export const copy: Record<Lang, Copy> = {
         slogan: '輪廻から抜け出す一人称パルクール',
         duration: '2024年5月 · 4日間',
         role: 'ソロ：ゲーム、アート、アセット、音楽',
-        tools: 'Godot',
+        tools: 'Godot, Three.js',
         link: 'https://noverraz.itch.io/gnostic-death-experience',
         paragraphs: [
           'あなたは死に、光が迎えに来ます。走り、しゃがみ、ダッシュして、追いつかれて次の人生へ送り返される前に脱出しましょう。PlayStation 時代を思わせるローポリの、スピードラン向け一人称パルクールゲームです。',
-          '<a href="https://itch.io/jam/speedjam5">SpeedJam #5</a> のために4日間で、アート、3D アセット、音楽まですべてひとりで作りました。現在はウェブと Discord 向けのリメイクを制作しています。',
+          '<a href="https://itch.io/jam/speedjam5">SpeedJam #5</a> のために4日間で、アート、3D アセット、音楽まですべてひとりで作りました。その後、ウェブ版を Three.js で作り直しました。ブラウザですぐに遊べます。',
         ],
       },
       'sheep-keep': {
@@ -1644,14 +1644,14 @@ export const copy: Record<Lang, Copy> = {
       },
       'sumo-shooters': {
         name: 'Sumo Shooters',
-        slogan: 'ビリヤードと相撲を混ぜた、2人用のモバイルゲーム',
+        slogan: 'ビリヤードと相撲を混ぜた、1〜2人用のゲーム',
         duration: '2020年',
         role: 'ソロ',
         tools: 'Unity',
         link: 'https://luuknoverraz.itch.io/sumo-shooters',
         paragraphs: [
-          '2人で1台のスマートフォンを使い、ビリヤードのように相撲の玉をぶつけ合います。先に相手を5回場外へ押し出したほうの勝ちです。',
-          'フィールドに現れるパワーアップクリスタルで一時的に有利になれるほか、複数のステージで戦え、色も自由に選べます。Android と Windows で動作します。',
+          '2人で1つの画面を使い、ビリヤードのように相撲の玉をぶつけ合います。相手がいないときは、コンピューターと対戦できます。先に相手を5回場外へ押し出したほうの勝ちです。',
+          'フィールドに現れるパワーアップクリスタルで一時的に有利になれるほか、複数のステージで戦え、色も自由に選べます。ブラウザのほか、Android、Windows、Mac、Linux で遊べます。',
         ],
       },
       'besyes': {
@@ -1772,11 +1772,11 @@ export const copy: Record<Lang, Copy> = {
         slogan: '逃出轮回的第一人称跑酷',
         duration: '2024 年 5 月 · 4 天',
         role: '独立完成：游戏、美术、素材与音乐',
-        tools: 'Godot',
+        tools: 'Godot, Three.js',
         link: 'https://noverraz.itch.io/gnostic-death-experience',
         paragraphs: [
           '你已经死了，而那道光正朝你而来。奔跑、下蹲、冲刺，赶在它追上你、把你送回去再过一世之前逃出去。这是一款为速通而生的第一人称跑酷游戏，采用 PlayStation 时代的低多边形风格。',
-          '我为 <a href="https://itch.io/jam/speedjam5">SpeedJam #5</a> 用四天独自做完了它，包括全部美术、3D 素材和音乐。目前我正在制作面向网页和 Discord 的重制版。',
+          '我为 <a href="https://itch.io/jam/speedjam5">SpeedJam #5</a> 用四天独自做完了它，包括全部美术、3D 素材和音乐。后来我用 Three.js 重做了网页版，可以直接在浏览器里玩。',
         ],
       },
       'sheep-keep': {
@@ -1915,14 +1915,14 @@ export const copy: Record<Lang, Copy> = {
       },
       'sumo-shooters': {
         name: 'Sumo Shooters',
-        slogan: '一款把台球和相扑混在一起的双人手机游戏',
+        slogan: '一款把台球和相扑混在一起的单人或双人游戏',
         duration: '2020 年',
         role: '独立完成',
         tools: 'Unity',
         link: 'https://luuknoverraz.itch.io/sumo-shooters',
         paragraphs: [
-          '两名玩家共用一部手机，像打台球一样把自己的相扑球朝对方撞去。先把对方撞出场地五次的人获胜。',
-          '场上会出现强化水晶，带来短暂的优势；游戏有多个场地可以对战，还能自选颜色。支持 Android 和 Windows。',
+          '两名玩家共用一块屏幕，像打台球一样把自己的相扑球朝对方撞去。身边没人时，也可以和电脑对战。先把对方撞出场地五次的人获胜。',
+          '场上会出现强化水晶，带来短暂的优势；游戏有多个场地可以对战，还能自选颜色。可以在浏览器中玩，也支持 Android、Windows、Mac 和 Linux。',
         ],
       },
       'besyes': {
@@ -2183,13 +2183,13 @@ export const earlierGames: EarlierGame[] = [
     year: 2020,
     engine: 'Unity',
     text: {
-      nl: 'Een mobiele game voor twee spelers die biljart met sumo mixt.',
-      en: 'A two-player mobile game that mixes billiards with sumo.',
-      es: 'Un juego para móvil de dos jugadores que mezcla billar y sumo.',
-      ja: 'ビリヤードと相撲を混ぜた、2人用のモバイルゲーム。',
-      de: 'Ein Handyspiel für zwei, das Billard mit Sumo mischt.',
-      fr: 'Un jeu mobile à deux qui mélange billard et sumo.',
-      zh: '一款把台球和相扑混在一起的双人手机游戏。',
+      nl: 'Een game voor één of twee spelers die biljart met sumo mixt.',
+      en: 'A game for one or two players that mixes billiards with sumo.',
+      es: 'Un juego para uno o dos jugadores que mezcla billar y sumo.',
+      ja: 'ビリヤードと相撲を混ぜた、1〜2人用のゲーム。',
+      de: 'Ein Spiel für ein oder zwei Personen, das Billard mit Sumo mischt.',
+      fr: 'Un jeu pour un ou deux joueurs qui mélange billard et sumo.',
+      zh: '一款把台球和相扑混在一起的单人或双人游戏。',
     },
   },
   {
