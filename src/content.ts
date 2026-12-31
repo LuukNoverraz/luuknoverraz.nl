@@ -124,11 +124,12 @@ export const copy: Record<Lang, Copy> = {
         duration: 'december 2026 – heden · in ontwikkeling',
         role: 'Solo-ontwikkelaar',
         tools: 'TypeScript, Three.js, Cloudflare Workers',
+        link: 'https://whoball.io/',
         paragraphs: [
           'Whoball is een verzameling aardrijkskundespellen op een 3D-wereldbol vol countryballs: ronde poppetjes met de vlag van hun land. In Rare finds krijg je elke dag vijf vragen, zoals “Noem een land in Afrika”. Elk goed antwoord levert punten op, en hoe minder bekend je antwoord, hoe meer.',
           'In Who’s that ball? verstopt één bal zich op de wereldbol. Je stelt vragen in je eigen woorden, de bal zegt alleen ja of nee, en elke bal die het niet kan zijn valt om. Een klein neuraal netwerk, speciaal voor dit spel gemaakt, zoekt uit wat je bedoelt. Het draait helemaal op je eigen apparaat.',
           'Hot Ball is het partyspel: een hete aardappel voor twee tot acht spelers, samen rond één scherm of ieder op een eigen apparaat via een link. Met een goed antwoord geef je de Hot Ball door, en niemand weet wanneer hij ontploft.',
-          'Ik maak Whoball met TypeScript en Three.js. Het is nog niet openbaar: eerst komt het uit als gratis website, daarna als app voor iPhone en Android.',
+          'Ik maak Whoball met TypeScript en Three.js. Je speelt het gratis in je browser op <a href="https://whoball.io/">whoball.io</a>. Apps voor iPhone en Android zijn in de maak.',
         ],
       },
       'your-honor-wtf': {
@@ -393,11 +394,12 @@ export const copy: Record<Lang, Copy> = {
         duration: 'December 2026 – present · in development',
         role: 'Solo developer',
         tools: 'TypeScript, Three.js, Cloudflare Workers',
+        link: 'https://whoball.io/',
         paragraphs: [
           'Whoball is a set of geography games on a 3D globe full of countryballs: round little characters that wear the flag of their country. In Rare finds you get five questions a day, such as “Name a country in Africa”. Every right answer scores, and the less known your answer, the more points you get.',
           'In Who’s that ball? one ball is hiding on the globe. You ask questions in your own words, the ball only says yes or no, and every ball it can’t be falls over. A small neural network, made for this game, works out what you mean. It runs entirely on your own device.',
           'Hot Ball is the party game: hot potato for two to eight players, together around one screen or each on their own device with a link. A right answer passes the Hot Ball on, and nobody knows when it will blow up.',
-          'I’m building Whoball with TypeScript and Three.js. It isn’t public yet: it will come out as a free website first, and then as an app for iPhone and Android.',
+          'I’m building Whoball with TypeScript and Three.js. You can play it for free in your browser at <a href="https://whoball.io/">whoball.io</a>. Apps for iPhone and Android are in the works.',
         ],
       },
       'your-honor-wtf': {
@@ -662,11 +664,12 @@ export const copy: Record<Lang, Copy> = {
         duration: 'Dezember 2026 – heute · in Entwicklung',
         role: 'Solo-Entwickler',
         tools: 'TypeScript, Three.js, Cloudflare Workers',
+        link: 'https://whoball.io/',
         paragraphs: [
           'Whoball ist eine Sammlung von Geografiespielen auf einem 3D-Globus voller Countryballs: runde Figuren, die die Flagge ihres Landes tragen. In Rare finds bekommst du jeden Tag fünf Fragen, etwa „Nenne ein Land in Afrika“. Jede richtige Antwort bringt Punkte, und je unbekannter deine Antwort, desto mehr.',
           'In Who’s that ball? versteckt sich ein Ball auf dem Globus. Du stellst Fragen in deinen eigenen Worten, der Ball sagt nur Ja oder Nein, und jeder Ball, der es nicht sein kann, fällt um. Ein kleines neuronales Netz, eigens für dieses Spiel gemacht, findet heraus, was du meinst. Es läuft vollständig auf deinem eigenen Gerät.',
           'Hot Ball ist das Partyspiel: heiße Kartoffel für zwei bis acht Personen, gemeinsam an einem Bildschirm oder per Link jeder am eigenen Gerät. Mit einer richtigen Antwort gibst du den Hot Ball weiter, und niemand weiß, wann er explodiert.',
-          'Ich entwickle Whoball mit TypeScript und Three.js. Es ist noch nicht öffentlich: Zuerst erscheint es als kostenlose Website, danach als App für iPhone und Android.',
+          'Ich entwickle Whoball mit TypeScript und Three.js. Du kannst es kostenlos im Browser auf <a href="https://whoball.io/">whoball.io</a> spielen. Apps für iPhone und Android sind in Arbeit.',
         ],
       },
       'your-honor-wtf': {
@@ -934,11 +937,12 @@ export const copy: Record<Lang, Copy> = {
         duration: 'décembre 2026 – aujourd’hui · en développement',
         role: 'Développeur solo',
         tools: 'TypeScript, Three.js, Cloudflare Workers',
+        link: 'https://whoball.io/',
         paragraphs: [
           'Whoball est un ensemble de jeux de géographie sur un globe en 3D rempli de countryballs : de petits personnages ronds aux couleurs du drapeau de leur pays. Dans Rare finds, vous recevez cinq questions par jour, comme « Citez un pays d’Afrique ». Chaque bonne réponse rapporte des points, et moins elle est connue, plus elle en rapporte.',
           'Dans Who’s that ball?, une balle se cache sur le globe. Vous posez des questions avec vos propres mots, elle répond seulement par oui ou par non, et toutes les balles qui ne peuvent pas être la bonne tombent. Un petit réseau de neurones, conçu pour ce jeu, devine ce que vous voulez dire. Il fonctionne entièrement sur votre appareil.',
           'Hot Ball est le jeu de soirée : une patate chaude pour deux à huit personnes, autour d’un même écran ou chacune sur son appareil grâce à un lien. Une bonne réponse permet de passer la Hot Ball, et personne ne sait quand elle va exploser.',
-          'Je développe Whoball avec TypeScript et Three.js. Le jeu n’est pas encore public : il sortira d’abord sous forme de site web gratuit, puis d’application pour iPhone et Android.',
+          'Je développe Whoball avec TypeScript et Three.js. Vous pouvez y jouer gratuitement dans votre navigateur sur <a href="https://whoball.io/">whoball.io</a>. Des applications pour iPhone et Android sont en préparation.',
         ],
       },
       'your-honor-wtf': {
@@ -1205,11 +1209,12 @@ export const copy: Record<Lang, Copy> = {
         duration: 'diciembre de 2026 – actualidad · en desarrollo',
         role: 'Desarrollador en solitario',
         tools: 'TypeScript, Three.js, Cloudflare Workers',
+        link: 'https://whoball.io/',
         paragraphs: [
           'Whoball es un conjunto de juegos de geografía en un globo terráqueo 3D lleno de countryballs: pequeños personajes redondos que llevan la bandera de su país. En Rare finds recibes cinco preguntas al día, como «Nombra un país de África». Toda respuesta correcta da puntos, y cuanto menos conocida sea, más puntos ganas.',
           'En Who’s that ball? una bola se esconde en el globo. Haces preguntas con tus propias palabras, la bola solo dice sí o no, y todas las que no pueden ser se caen. Una pequeña red neuronal, creada para este juego, averigua lo que quieres decir. Funciona por completo en tu propio dispositivo.',
           'Hot Ball es el juego para fiestas: una patata caliente para entre dos y ocho personas, juntas alrededor de una pantalla o cada una en su dispositivo mediante un enlace. Con una respuesta correcta pasas la Hot Ball, y nadie sabe cuándo va a explotar.',
-          'Desarrollo Whoball con TypeScript y Three.js. Todavía no es público: primero saldrá como sitio web gratuito y después como aplicación para iPhone y Android.',
+          'Desarrollo Whoball con TypeScript y Three.js. Puedes jugar gratis en el navegador en <a href="https://whoball.io/">whoball.io</a>. Las aplicaciones para iPhone y Android están en camino.',
         ],
       },
       'your-honor-wtf': {
@@ -1476,11 +1481,12 @@ export const copy: Record<Lang, Copy> = {
         duration: '2026年12月 – 現在 · 開発中',
         role: 'ソロ開発',
         tools: 'TypeScript, Three.js, Cloudflare Workers',
+        link: 'https://whoball.io/',
         paragraphs: [
           '『Whoball』は、国旗をまとった丸いキャラクター「カントリーボール」でいっぱいの 3D 地球儀で遊ぶ地理ゲーム集です。「Rare finds」では、「アフリカの国をひとつ挙げてください」のような問題が毎日5問出ます。正解ならどれでも得点になり、知られていない答えほど高得点です。',
           '「Who’s that ball?」では、地球儀のどこかにボールがひとつ隠れています。自分の言葉で質問すると、ボールは「はい」か「いいえ」だけで答え、当てはまらないボールは倒れていきます。質問の意味を読み取るのは、このゲームのためにつくった小さなニューラルネットワーク。すべて手元の端末の中で動きます。',
           '「Hot Ball」はパーティーゲームです。2〜8人で遊ぶ爆弾回しのようなゲームで、ひとつの画面を囲んでも、リンクを使ってそれぞれの端末からでも遊べます。正解すれば Hot Ball を次の人に回せますが、いつ爆発するかは誰にもわかりません。',
-          'TypeScript と Three.js で開発しています。まだ一般公開はしていません。まず無料のウェブサイトとして、その後 iPhone と Android 向けのアプリとして公開する予定です。',
+          'TypeScript と Three.js で開発しています。<a href="https://whoball.io/">whoball.io</a> で、ブラウザから無料で遊べます。iPhone と Android 向けのアプリも準備中です。',
         ],
       },
       'your-honor-wtf': {
@@ -1747,11 +1753,12 @@ export const copy: Record<Lang, Copy> = {
         duration: '2026 年 12 月至今 · 开发中',
         role: '独立开发',
         tools: 'TypeScript, Three.js, Cloudflare Workers',
+        link: 'https://whoball.io/',
         paragraphs: [
           '《Whoball》是一组地理游戏，舞台是一个满是国家球的 3D 地球仪。国家球是披着本国国旗的圆滚滚的小角色。在 Rare finds 中，你每天会遇到五道题，比如“说出一个非洲国家”。答对就能得分，而且答案越冷门，得分越高。',
           '在 Who’s that ball? 中，有一个球藏在地球仪上。你用自己的话提问，它只回答“是”或“不是”，所有不可能的球都会倒下。一个专为这款游戏制作的小型神经网络会弄清你的意思，并且完全在你自己的设备上运行。',
           'Hot Ball 是派对游戏：二到八人玩的“烫手山芋”，可以围着同一块屏幕，也可以通过链接各用各的设备。答对了就能把 Hot Ball 传出去，但没人知道它什么时候会爆炸。',
-          '我用 TypeScript 和 Three.js 开发《Whoball》。它目前尚未公开：会先以免费网站的形式推出，随后推出 iPhone 和 Android 应用。',
+          '我用 TypeScript 和 Three.js 开发《Whoball》。你可以在 <a href="https://whoball.io/">whoball.io</a> 用浏览器免费游玩，iPhone 和 Android 应用正在开发中。',
         ],
       },
       'your-honor-wtf': {
