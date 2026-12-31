@@ -1,12 +1,13 @@
 import type { ImageMetadata } from 'astro';
 import type { Lang, ProjectSlug } from './content';
-import everestHalfFull from './assets/posters/everest-half-full.jpg';
+import whoball from './assets/posters/whoball.jpg';
 import yourHonorWtf from './assets/posters/your-honor-wtf.png';
 import gnosticDeathExperience from './assets/posters/gnostic-death-experience.png';
 import sheepKeep from './assets/posters/sheep-keep.png';
-import ehfValley from './assets/images/everest-half-full/valley.jpg';
-import ehfSummitNight from './assets/images/everest-half-full/summit-night.jpg';
-import ehfBaseCamp from './assets/images/everest-half-full/base-camp.jpg';
+import wbMenu from './assets/images/whoball/menu.jpg';
+import wbRareFinds from './assets/images/whoball/rare-finds.jpg';
+import wbWhosThatBall from './assets/images/whoball/whos-that-ball.jpg';
+import wbHotBall from './assets/images/whoball/hot-ball.jpg';
 import yhVerdictCaveman from './assets/images/your-honor-wtf/verdict-caveman.jpg';
 import yhAccusation from './assets/images/your-honor-wtf/accusation.jpg';
 import yhVerdictPirate from './assets/images/your-honor-wtf/verdict-pirate.jpg';
@@ -81,43 +82,44 @@ interface ProjectMedia {
 
 // One entry per slug in content.ts. Import images from ./assets and list them here.
 export const media: Record<ProjectSlug, ProjectMedia> = {
-  'everest-half-full': {
-    poster: everestHalfFull,
+  'whoball': {
+    poster: whoball,
+    hero: wbMenu,
     images: [
       {
-        src: ehfValley,
+        src: wbRareFinds,
         alt: {
-          nl: 'Een gehandschoende hand houdt een vol glas water vast in een groen dal, met besneeuwde bergen in de verte.',
-          en: 'A gloved hand holds a full glass of water in a green valley, with snowy mountains in the distance.',
-          es: 'Una mano enguantada sostiene un vaso lleno de agua en un valle verde, con montañas nevadas a lo lejos.',
-          ja: '緑の谷で、手袋をした手が水のいっぱい入ったコップを持っている。遠くに雪山が見える。',
-          de: 'Eine behandschuhte Hand hält ein volles Glas Wasser in einem grünen Tal, in der Ferne verschneite Berge.',
-          fr: 'Une main gantée tient un verre d’eau plein dans une vallée verte, avec des montagnes enneigées au loin.',
-          zh: '一只戴着手套的手在绿色山谷中端着一满杯水，远处是雪山。',
+          nl: 'Een vraag in Rare finds, “Name a country in Africa”, met de bal van de Comoren op de wereldbol en 100 punten.',
+          en: 'A question in Rare finds, “Name a country in Africa”, with the ball of the Comoros on the globe and 100 points.',
+          es: 'Una pregunta de Rare finds, «Name a country in Africa», con la bola de Comoras en el globo y 100 puntos.',
+          ja: '「Rare finds」の問題「Name a country in Africa」。地球儀の上にコモロのボールがいて、100点を獲得している。',
+          de: 'Eine Frage in Rare finds, „Name a country in Africa“, mit dem Ball der Komoren auf dem Globus und 100 Punkten.',
+          fr: 'Une question de Rare finds, « Name a country in Africa », avec la balle des Comores sur le globe et 100 points.',
+          zh: 'Rare finds 中的一道题“Name a country in Africa”，地球仪上是科摩罗的球，得了 100 分。',
         },
       },
       {
-        src: ehfSummitNight,
+        src: wbWhosThatBall,
         alt: {
-          nl: 'Het glas water bij nacht, hoog boven een zee van bergtoppen onder een sterrenhemel.',
-          en: 'The glass of water at night, high above a sea of peaks under a starry sky.',
-          es: 'El vaso de agua de noche, muy por encima de un mar de cumbres bajo un cielo estrellado.',
-          ja: '夜、星空の下に連なる峰々のはるか上で持たれた水のコップ。',
-          de: 'Das Glas Wasser bei Nacht, hoch über einem Meer von Gipfeln unter dem Sternenhimmel.',
-          fr: 'Le verre d’eau de nuit, très haut au-dessus d’une mer de sommets sous un ciel étoilé.',
-          zh: '夜色中的那杯水，高悬于星空下的群峰之上。',
+          nl: 'Who’s that ball? na één vraag: 56 ballen met Afrikaanse vlaggen staan nog op de wereldbol, naast de verstopte grijze bal.',
+          en: 'Who’s that ball? after one question: 56 balls with African flags are still standing on the globe, next to the hidden grey ball.',
+          es: 'Who’s that ball? tras una pregunta: 56 bolas con banderas africanas siguen en pie en el globo, junto a la bola gris escondida.',
+          ja: '質問をひとつした後の「Who’s that ball?」。アフリカの国旗のボール56個が地球儀に残り、横に正体を隠した灰色のボールがいる。',
+          de: 'Who’s that ball? nach einer Frage: 56 Bälle mit afrikanischen Flaggen stehen noch auf dem Globus, neben dem versteckten grauen Ball.',
+          fr: 'Who’s that ball? après une question : 56 balles aux drapeaux africains sont encore debout sur le globe, à côté de la balle grise cachée.',
+          zh: 'Who’s that ball? 提出一个问题之后：地球仪上还站着 56 个非洲国旗的球，旁边是隐藏身份的灰色球。',
         },
       },
       {
-        src: ehfBaseCamp,
+        src: wbHotBall,
         alt: {
-          nl: 'Het glas water op een rotsige vlakte bij twee tenten van Base Camp, tussen besneeuwde hellingen.',
-          en: 'The glass of water on a rocky plain near two Base Camp tents, between snowy slopes.',
-          es: 'El vaso de agua en una llanura rocosa junto a dos tiendas del campo base, entre laderas nevadas.',
-          ja: '雪の斜面に囲まれた岩場、ベースキャンプの2張りのテントの近くにある水のコップ。',
-          de: 'Das Glas Wasser auf einer felsigen Ebene bei zwei Zelten des Basislagers, zwischen verschneiten Hängen.',
-          fr: 'Le verre d’eau sur un plateau rocheux près de deux tentes du camp de base, entre des pentes enneigées.',
-          zh: '那杯水在大本营两顶帐篷附近的碎石平地上，四周是积雪的山坡。',
+          nl: 'Hot Ball met vier spelers rond de wereldbol. De brandende Hot Ball stuitert op het hoofd van Brazilië.',
+          en: 'Hot Ball with four players around the globe. The burning Hot Ball bounces on Brazil’s head.',
+          es: 'Hot Ball con cuatro jugadores alrededor del globo. La Hot Ball en llamas rebota sobre la cabeza de Brasil.',
+          ja: '4人で遊ぶ「Hot Ball」。地球儀を囲むプレイヤーのうち、ブラジルの頭の上で燃える Hot Ball が弾んでいる。',
+          de: 'Hot Ball mit vier Spielern rund um den Globus. Der brennende Hot Ball hüpft auf dem Kopf von Brasilien.',
+          fr: 'Hot Ball avec quatre joueurs autour du globe. La Hot Ball en feu rebondit sur la tête du Brésil.',
+          zh: '四名玩家围着地球仪玩 Hot Ball，燃烧的 Hot Ball 在巴西的头顶上弹跳。',
         },
       },
     ],

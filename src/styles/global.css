@@ -529,8 +529,8 @@ a:hover {
     object-fit: cover;
   }
 
-  &[data-slug='everest-half-full'] {
-    view-transition-name: media-everest-half-full;
+  &[data-slug='whoball'] {
+    view-transition-name: media-whoball;
   }
   &[data-slug='your-honor-wtf'] {
     view-transition-name: media-your-honor-wtf;

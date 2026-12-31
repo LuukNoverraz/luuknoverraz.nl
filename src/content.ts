@@ -24,7 +24,7 @@ export const base = (lang: Lang) => (lang === 'nl' ? '/' : `/${lang}/`);
 // Projects shown under the card, in this order. To add one: add its slug here, its
 // copy under `projects` (both languages) and its media in projects.ts.
 export const projectSlugs: readonly string[] = [
-  'everest-half-full',
+  'whoball',
   'your-honor-wtf',
   'gnostic-death-experience',
   'sheep-keep',
@@ -118,17 +118,17 @@ export const copy: Record<Lang, Copy> = {
     back: 'Terug',
     projectLabels: { date: 'Periode', role: 'Rol', tools: 'Tools', link: 'Spelen' },
     projects: {
-      'everest-half-full': {
-        name: 'Everest Half Full',
-        slogan: 'Draag een glas water de Mount Everest op',
-        duration: 'september 2026 – heden · in ontwikkeling',
+      'whoball': {
+        name: 'Whoball',
+        slogan: 'Dagelijkse aardrijkskundespellen op een wereldbol vol countryballs',
+        duration: 'december 2026 – heden · in ontwikkeling',
         role: 'Solo-ontwikkelaar',
-        tools: 'Godot 4',
+        tools: 'TypeScript, Three.js, Cloudflare Workers',
         paragraphs: [
-          'Eén berg, één glas water, en zo veel mogelijk daarvan over als je boven bent. Everest Half Full is een firstperson-klimgame over iets onnodigs naar een onredelijke plek brengen.',
-          'Het moeilijke is bewegen. Een gehaaste stap, een harde landing of een windvlaag over een open graat, en het water gaat over de rand. Bijvullen kan niet, en wat gemorst is blijft gemorst. Een leeg glas beëindigt je poging niet; de vraag is hoeveel je meeneemt naar boven.',
-          'De vorm van de berg is gebaseerd op hoogtegegevens van het Everest-gebied, in een bewust eenvoudige low-poly stijl met bewegende luchten en water dat op elke stap reageert. Er is geen gemarkeerde route: vanaf Base Camp zoek je zelf je weg omhoog.',
-          'Het is mijn grootste game tot nu toe. Ik maak hem in mijn eentje in Godot 4, voor pc, en bereid hem nu voor op een gesloten playtest. Er is nog geen releasedatum.',
+          'Whoball is een verzameling aardrijkskundespellen op een 3D-wereldbol vol countryballs: ronde poppetjes met de vlag van hun land. In Rare finds krijg je elke dag vijf vragen, zoals “Noem een land in Afrika”. Elk goed antwoord levert punten op, en hoe minder bekend je antwoord, hoe meer.',
+          'In Who’s that ball? verstopt één bal zich op de wereldbol. Je stelt vragen in je eigen woorden, de bal zegt alleen ja of nee, en elke bal die het niet kan zijn valt om. Een klein neuraal netwerk, speciaal voor dit spel gemaakt, zoekt uit wat je bedoelt. Het draait helemaal op je eigen apparaat.',
+          'Hot Ball is het partyspel: een hete aardappel voor twee tot acht spelers, samen rond één scherm of ieder op een eigen apparaat via een link. Met een goed antwoord geef je de Hot Ball door, en niemand weet wanneer hij ontploft.',
+          'Ik maak Whoball met TypeScript en Three.js. Het is nog niet openbaar: eerst komt het uit als gratis website, daarna als app voor iPhone en Android.',
         ],
       },
       'your-honor-wtf': {
@@ -365,7 +365,7 @@ export const copy: Record<Lang, Copy> = {
     about: {
       title: 'Over mij',
       paragraphs: [
-        'Ik ben Luuk, game- en webontwikkelaar en student filosofie aan de UvA. Mijn games maak ik van begin tot eind zelf, van het ontwerp en de techniek tot de graphics, 3D-modellen en zelfs de muziek. Zelf boulder ik graag, en dat inspireerde me bij <a href="%base%everest-half-full/">Everest Half Full</a>, mijn grootste game tot nu toe: je draagt een glas water de Mount Everest op en probeert boven zo veel mogelijk over te hebben.',
+        'Ik ben Luuk, game- en webontwikkelaar en student filosofie aan de UvA. Mijn games maak ik van begin tot eind zelf, van het ontwerp en de techniek tot de graphics, 3D-modellen en zelfs de muziek. Nu werk ik aan <a href="%base%whoball/">Whoball</a>: dagelijkse aardrijkskundespellen op een wereldbol vol countryballs. Als ik niet achter een scherm zit, boulder ik graag.',
         'Ik sta open voor samenwerkingen aan games, freelance webprojecten en stages. Stuur gerust een <a href="mailto:luuknoverraz@gmail.com">mail</a>, ook als je gewoon wilt praten over games of filosofie.',
       ],
     },
@@ -387,17 +387,17 @@ export const copy: Record<Lang, Copy> = {
     back: 'Back',
     projectLabels: { date: 'Period', role: 'Role', tools: 'Tools', link: 'Play' },
     projects: {
-      'everest-half-full': {
-        name: 'Everest Half Full',
-        slogan: 'Carry a glass of water up Mount Everest',
-        duration: 'September 2026 – present · in development',
+      'whoball': {
+        name: 'Whoball',
+        slogan: 'Daily geography games on a globe full of countryballs',
+        duration: 'December 2026 – present · in development',
         role: 'Solo developer',
-        tools: 'Godot 4',
+        tools: 'TypeScript, Three.js, Cloudflare Workers',
         paragraphs: [
-          'One mountain, one glass of water, and as much of it left at the top as you can manage. Everest Half Full is a first-person climbing game about taking something unnecessary somewhere unreasonable.',
-          'The hard part is moving. A hurried step, a rough landing or a gust across an exposed ridge sends water over the rim. There are no refills, and what spills stays spilled. An empty glass does not end the attempt; the question is how much you bring with you.',
-          'The shape of the mountain draws on elevation data from the Everest region, in a deliberately simple low-poly style with moving skies and water that responds to every step. There is no marked route: from Base Camp you find your own way up.',
-          'It is my largest game so far. I am building it on my own in Godot 4, for PC, and preparing it for a closed playtest. There is no release date yet.',
+          'Whoball is a set of geography games on a 3D globe full of countryballs: round little characters that wear the flag of their country. In Rare finds you get five questions a day, such as “Name a country in Africa”. Every right answer scores, and the less known your answer, the more points you get.',
+          'In Who’s that ball? one ball is hiding on the globe. You ask questions in your own words, the ball only says yes or no, and every ball it can’t be falls over. A small neural network, made for this game, works out what you mean. It runs entirely on your own device.',
+          'Hot Ball is the party game: hot potato for two to eight players, together around one screen or each on their own device with a link. A right answer passes the Hot Ball on, and nobody knows when it will blow up.',
+          'I’m building Whoball with TypeScript and Three.js. It isn’t public yet: it will come out as a free website first, and then as an app for iPhone and Android.',
         ],
       },
       'your-honor-wtf': {
@@ -634,7 +634,7 @@ export const copy: Record<Lang, Copy> = {
     about: {
       title: 'About me',
       paragraphs: [
-        'I’m Luuk, a game and web developer and a philosophy student at the University of Amsterdam. I make my games myself from start to finish, from the design and the technical side to the graphics, 3D models and even the music. I love bouldering, and it inspired <a href="%base%everest-half-full/">Everest Half Full</a>, my biggest game so far: you carry a glass of water up Mount Everest and try to have as much of it left at the top as you can.',
+        'I’m Luuk, a game and web developer and a philosophy student at the University of Amsterdam. I make my games myself from start to finish, from the design and the technical side to the graphics, 3D models and even the music. Right now I’m working on <a href="%base%whoball/">Whoball</a>: daily geography games on a globe full of countryballs. Away from the screen, I love bouldering.',
         'I’m open to collaborations on games, freelance web projects and internships. Feel free to send me an <a href="mailto:luuknoverraz@gmail.com">email</a>, even if you just want to talk about games or philosophy.',
       ],
     },
@@ -656,17 +656,17 @@ export const copy: Record<Lang, Copy> = {
     back: 'Zurück',
     projectLabels: { date: 'Zeitraum', role: 'Rolle', tools: 'Werkzeuge', link: 'Spielen' },
     projects: {
-      'everest-half-full': {
-        name: 'Everest Half Full',
-        slogan: 'Trag ein Glas Wasser auf den Mount Everest',
-        duration: 'September 2026 – heute · in Entwicklung',
+      'whoball': {
+        name: 'Whoball',
+        slogan: 'Tägliche Geografiespiele auf einem Globus voller Countryballs',
+        duration: 'Dezember 2026 – heute · in Entwicklung',
         role: 'Solo-Entwickler',
-        tools: 'Godot 4',
+        tools: 'TypeScript, Three.js, Cloudflare Workers',
         paragraphs: [
-          'Ein Berg, ein Glas Wasser, und oben so viel davon übrig wie möglich. Everest Half Full ist ein Kletterspiel in der Ich-Perspektive darüber, etwas Unnötiges an einen unvernünftigen Ort zu bringen.',
-          'Das Schwierige ist die Bewegung. Ein hastiger Schritt, eine harte Landung oder eine Böe auf einem ungeschützten Grat, und das Wasser schwappt über den Rand. Nachfüllen gibt es nicht, und was verschüttet ist, bleibt verschüttet. Ein leeres Glas beendet den Versuch nicht; die Frage ist, wie viel du mit nach oben bringst.',
-          'Die Form des Berges beruht auf Höhendaten der Everest-Region, in einem bewusst schlichten Low-Poly-Stil mit bewegtem Himmel und Wasser, das auf jeden Schritt reagiert. Eine markierte Route gibt es nicht: Vom Basislager aus suchst du dir deinen eigenen Weg nach oben.',
-          'Es ist mein bisher größtes Spiel. Ich entwickle es allein in Godot 4, für den PC, und bereite es gerade auf einen geschlossenen Playtest vor. Ein Veröffentlichungsdatum gibt es noch nicht.',
+          'Whoball ist eine Sammlung von Geografiespielen auf einem 3D-Globus voller Countryballs: runde Figuren, die die Flagge ihres Landes tragen. In Rare finds bekommst du jeden Tag fünf Fragen, etwa „Nenne ein Land in Afrika“. Jede richtige Antwort bringt Punkte, und je unbekannter deine Antwort, desto mehr.',
+          'In Who’s that ball? versteckt sich ein Ball auf dem Globus. Du stellst Fragen in deinen eigenen Worten, der Ball sagt nur Ja oder Nein, und jeder Ball, der es nicht sein kann, fällt um. Ein kleines neuronales Netz, eigens für dieses Spiel gemacht, findet heraus, was du meinst. Es läuft vollständig auf deinem eigenen Gerät.',
+          'Hot Ball ist das Partyspiel: heiße Kartoffel für zwei bis acht Personen, gemeinsam an einem Bildschirm oder per Link jeder am eigenen Gerät. Mit einer richtigen Antwort gibst du den Hot Ball weiter, und niemand weiß, wann er explodiert.',
+          'Ich entwickle Whoball mit TypeScript und Three.js. Es ist noch nicht öffentlich: Zuerst erscheint es als kostenlose Website, danach als App für iPhone und Android.',
         ],
       },
       'your-honor-wtf': {
@@ -903,7 +903,7 @@ export const copy: Record<Lang, Copy> = {
     about: {
       title: 'Über mich',
       paragraphs: [
-        'Ich bin Luuk, Spiele- und Webentwickler und Philosophiestudent an der Universität von Amsterdam. Meine Spiele mache ich von Anfang bis Ende selbst, vom Design und der Technik über die Grafik und die 3D-Modelle bis hin zur Musik. Ich bouldere selbst gern, und das hat mich zu <a href="%base%everest-half-full/">Everest Half Full</a> inspiriert, meinem bisher größten Spiel: Du trägst ein Glas Wasser auf den Mount Everest und versuchst, oben so viel wie möglich davon übrig zu haben.',
+        'Ich bin Luuk, Spiele- und Webentwickler und Philosophiestudent an der Universität von Amsterdam. Meine Spiele mache ich von Anfang bis Ende selbst, vom Design und der Technik über die Grafik und die 3D-Modelle bis hin zur Musik. Zurzeit arbeite ich an <a href="%base%whoball/">Whoball</a>: täglichen Geografiespielen auf einem Globus voller Countryballs. Abseits des Bildschirms bouldere ich gern.',
         'Ich bin offen für Zusammenarbeit an Spielen, freiberufliche Webprojekte und Praktika. Schreib mir gern eine <a href="mailto:luuknoverraz@gmail.com">E-Mail</a>, auch wenn du dich einfach über Spiele oder Philosophie unterhalten möchtest.',
       ],
     },
@@ -928,17 +928,17 @@ export const copy: Record<Lang, Copy> = {
     projectLabels: { date: 'Période', role: 'Rôle', tools: 'Outils', link: 'Jouer' },
     labelSuffix: '\u202f:', // French sets a thin space before a colon
     projects: {
-      'everest-half-full': {
-        name: 'Everest Half Full',
-        slogan: 'Porter un verre d’eau au sommet de l’Everest',
-        duration: 'septembre 2026 – aujourd’hui · en développement',
+      'whoball': {
+        name: 'Whoball',
+        slogan: 'Des jeux de géographie quotidiens sur un globe rempli de countryballs',
+        duration: 'décembre 2026 – aujourd’hui · en développement',
         role: 'Développeur solo',
-        tools: 'Godot 4',
+        tools: 'TypeScript, Three.js, Cloudflare Workers',
         paragraphs: [
-          'Une montagne, un verre d’eau et, une fois en haut, le plus d’eau possible encore dedans. Everest Half Full est un jeu d’escalade à la première personne où l’on emmène quelque chose d’inutile dans un endroit déraisonnable.',
-          'Le difficile, c’est de bouger. Un pas trop pressé, une réception brutale ou une rafale sur une arête exposée, et l’eau passe par-dessus le bord. Impossible de remplir le verre, et ce qui est renversé le reste. Un verre vide ne met pas fin à la tentative ; la question est de savoir combien vous en apportez jusqu’en haut.',
-          'La forme de la montagne s’appuie sur les données d’altitude de la région de l’Everest, dans un style low-poly volontairement simple, avec des ciels en mouvement et une eau qui réagit à chaque pas. Aucun itinéraire n’est balisé : depuis le camp de base, à vous de trouver votre chemin.',
-          'C’est mon plus grand jeu à ce jour. Je le développe seul avec Godot 4, pour PC, et je le prépare actuellement pour un test fermé. Il n’y a pas encore de date de sortie.',
+          'Whoball est un ensemble de jeux de géographie sur un globe en 3D rempli de countryballs : de petits personnages ronds aux couleurs du drapeau de leur pays. Dans Rare finds, vous recevez cinq questions par jour, comme « Citez un pays d’Afrique ». Chaque bonne réponse rapporte des points, et moins elle est connue, plus elle en rapporte.',
+          'Dans Who’s that ball?, une balle se cache sur le globe. Vous posez des questions avec vos propres mots, elle répond seulement par oui ou par non, et toutes les balles qui ne peuvent pas être la bonne tombent. Un petit réseau de neurones, conçu pour ce jeu, devine ce que vous voulez dire. Il fonctionne entièrement sur votre appareil.',
+          'Hot Ball est le jeu de soirée : une patate chaude pour deux à huit personnes, autour d’un même écran ou chacune sur son appareil grâce à un lien. Une bonne réponse permet de passer la Hot Ball, et personne ne sait quand elle va exploser.',
+          'Je développe Whoball avec TypeScript et Three.js. Le jeu n’est pas encore public : il sortira d’abord sous forme de site web gratuit, puis d’application pour iPhone et Android.',
         ],
       },
       'your-honor-wtf': {
@@ -1175,7 +1175,7 @@ export const copy: Record<Lang, Copy> = {
     about: {
       title: 'À propos de moi',
       paragraphs: [
-        'Je suis Luuk, développeur de jeux et de sites web, et étudiant en philosophie à l’Université d’Amsterdam. Je réalise mes jeux moi-même du début à la fin, de la conception et de la technique aux graphismes, en passant par les modèles 3D et même la musique. J’adore faire de l’escalade de bloc, et c’est ce qui m’a inspiré pour <a href="%base%everest-half-full/">Everest Half Full</a>, mon plus grand jeu à ce jour : vous portez un verre d’eau jusqu’au sommet de l’Everest en essayant d’en garder le plus possible.',
+        'Je suis Luuk, développeur de jeux et de sites web, et étudiant en philosophie à l’Université d’Amsterdam. Je réalise mes jeux moi-même du début à la fin, de la conception et de la technique aux graphismes, en passant par les modèles 3D et même la musique. En ce moment, je travaille sur <a href="%base%whoball/">Whoball</a> : des jeux de géographie quotidiens sur un globe rempli de countryballs. Loin des écrans, j’adore faire de l’escalade de bloc.',
         'Je suis ouvert aux collaborations sur des jeux, aux projets web en freelance et aux stages. N’hésitez pas à m’envoyer un <a href="mailto:luuknoverraz@gmail.com">e-mail</a>, même si vous voulez simplement parler de jeux ou de philosophie.',
       ],
     },
@@ -1199,17 +1199,17 @@ export const copy: Record<Lang, Copy> = {
     back: 'Volver',
     projectLabels: { date: 'Periodo', role: 'Rol', tools: 'Herramientas', link: 'Jugar' },
     projects: {
-      'everest-half-full': {
-        name: 'Everest Half Full',
-        slogan: 'Sube un vaso de agua al Everest',
-        duration: 'septiembre de 2026 – actualidad · en desarrollo',
+      'whoball': {
+        name: 'Whoball',
+        slogan: 'Juegos diarios de geografía en un globo lleno de countryballs',
+        duration: 'diciembre de 2026 – actualidad · en desarrollo',
         role: 'Desarrollador en solitario',
-        tools: 'Godot 4',
+        tools: 'TypeScript, Three.js, Cloudflare Workers',
         paragraphs: [
-          'Una montaña, un vaso de agua y, al llegar arriba, la mayor cantidad posible todavía dentro. Everest Half Full es un juego de escalada en primera persona sobre llevar algo innecesario a un lugar poco razonable.',
-          'Lo difícil es moverse. Un paso apresurado, un aterrizaje brusco o una ráfaga en una cresta expuesta hacen que el agua se salga por el borde. No se puede rellenar, y lo derramado, derramado está. Un vaso vacío no termina el intento; la cuestión es cuánta agua consigues llevar contigo.',
-          'La forma de la montaña se basa en datos de elevación de la región del Everest, con un estilo low-poly deliberadamente sencillo, cielos en movimiento y un agua que responde a cada paso. No hay ruta marcada: desde el campo base, el camino hacia arriba lo buscas tú.',
-          'Es mi juego más grande hasta la fecha. Lo desarrollo yo solo en Godot 4, para PC, y ahora lo estoy preparando para una prueba cerrada. Todavía no hay fecha de lanzamiento.',
+          'Whoball es un conjunto de juegos de geografía en un globo terráqueo 3D lleno de countryballs: pequeños personajes redondos que llevan la bandera de su país. En Rare finds recibes cinco preguntas al día, como «Nombra un país de África». Toda respuesta correcta da puntos, y cuanto menos conocida sea, más puntos ganas.',
+          'En Who’s that ball? una bola se esconde en el globo. Haces preguntas con tus propias palabras, la bola solo dice sí o no, y todas las que no pueden ser se caen. Una pequeña red neuronal, creada para este juego, averigua lo que quieres decir. Funciona por completo en tu propio dispositivo.',
+          'Hot Ball es el juego para fiestas: una patata caliente para entre dos y ocho personas, juntas alrededor de una pantalla o cada una en su dispositivo mediante un enlace. Con una respuesta correcta pasas la Hot Ball, y nadie sabe cuándo va a explotar.',
+          'Desarrollo Whoball con TypeScript y Three.js. Todavía no es público: primero saldrá como sitio web gratuito y después como aplicación para iPhone y Android.',
         ],
       },
       'your-honor-wtf': {
@@ -1446,7 +1446,7 @@ export const copy: Record<Lang, Copy> = {
     about: {
       title: 'Sobre mí',
       paragraphs: [
-        'Soy Luuk, desarrollador de videojuegos y web y estudiante de filosofía en la Universidad de Ámsterdam. Hago mis juegos yo mismo de principio a fin, desde el diseño y la parte técnica hasta los gráficos, los modelos 3D e incluso la música. Me encanta hacer boulder, y eso me inspiró para <a href="%base%everest-half-full/">Everest Half Full</a>, mi juego más grande hasta la fecha: llevas un vaso de agua hasta la cima del Everest e intentas que te quede la mayor cantidad posible.',
+        'Soy Luuk, desarrollador de videojuegos y web y estudiante de filosofía en la Universidad de Ámsterdam. Hago mis juegos yo mismo de principio a fin, desde el diseño y la parte técnica hasta los gráficos, los modelos 3D e incluso la música. Ahora mismo trabajo en <a href="%base%whoball/">Whoball</a>: juegos diarios de geografía en un globo lleno de countryballs. Lejos de la pantalla, me encanta hacer boulder.',
         'Estoy abierto a colaboraciones en juegos, proyectos web freelance y prácticas. No dudes en escribirme un <a href="mailto:luuknoverraz@gmail.com">correo</a>, aunque solo quieras hablar de juegos o de filosofía.',
       ],
     },
@@ -1470,17 +1470,17 @@ export const copy: Record<Lang, Copy> = {
     projectLabels: { date: '期間', role: '担当', tools: 'ツール', link: 'プレイ' },
     labelSuffix: '：',
     projects: {
-      'everest-half-full': {
-        name: 'Everest Half Full',
-        slogan: 'コップ一杯の水を持ってエベレストに登る',
-        duration: '2026年9月 – 現在 · 開発中',
+      'whoball': {
+        name: 'Whoball',
+        slogan: 'カントリーボールでいっぱいの地球儀で遊ぶ、毎日の地理ゲーム',
+        duration: '2026年12月 – 現在 · 開発中',
         role: 'ソロ開発',
-        tools: 'Godot 4',
+        tools: 'TypeScript, Three.js, Cloudflare Workers',
         paragraphs: [
-          '山がひとつ、水が一杯。頂上にどれだけ残せるか。『Everest Half Full』は、必要のないものを理不尽な場所まで運ぶ、一人称視点の登山ゲームです。',
-          '難しいのは動くことです。急いだ一歩、荒い着地、吹きさらしの尾根を抜ける突風。どれも水を縁からこぼしてしまいます。注ぎ足しはできず、こぼれた水は戻りません。コップが空になっても挑戦は終わりません。問われるのは、どれだけ持って上がれるかです。',
-          '山の形はエベレスト周辺の標高データをもとにしています。あえてシンプルにしたローポリの世界に、移ろう空と、一歩ごとに揺れる水。決められたルートはなく、ベースキャンプから自分で道を探して登ります。',
-          'これまでで最も大きな作品です。Godot 4 を使ってひとりで開発しており、PC 向けに、現在クローズドのプレイテストに向けて準備を進めています。発売日は未定です。',
+          '『Whoball』は、国旗をまとった丸いキャラクター「カントリーボール」でいっぱいの 3D 地球儀で遊ぶ地理ゲーム集です。「Rare finds」では、「アフリカの国をひとつ挙げてください」のような問題が毎日5問出ます。正解ならどれでも得点になり、知られていない答えほど高得点です。',
+          '「Who’s that ball?」では、地球儀のどこかにボールがひとつ隠れています。自分の言葉で質問すると、ボールは「はい」か「いいえ」だけで答え、当てはまらないボールは倒れていきます。質問の意味を読み取るのは、このゲームのためにつくった小さなニューラルネットワーク。すべて手元の端末の中で動きます。',
+          '「Hot Ball」はパーティーゲームです。2〜8人で遊ぶ爆弾回しのようなゲームで、ひとつの画面を囲んでも、リンクを使ってそれぞれの端末からでも遊べます。正解すれば Hot Ball を次の人に回せますが、いつ爆発するかは誰にもわかりません。',
+          'TypeScript と Three.js で開発しています。まだ一般公開はしていません。まず無料のウェブサイトとして、その後 iPhone と Android 向けのアプリとして公開する予定です。',
         ],
       },
       'your-honor-wtf': {
@@ -1717,7 +1717,7 @@ export const copy: Record<Lang, Copy> = {
     about: {
       title: '自己紹介',
       paragraphs: [
-        'Luuk です。ゲーム・ウェブ開発者で、アムステルダム大学で哲学を学んでいます。ゲームは設計や技術面からグラフィック、3D モデル、音楽まで、最初から最後まで自分でつくっています。ボルダリングが好きで、それが『<a href="%base%everest-half-full/">Everest Half Full</a>』のヒントにもなりました。これまでで最大の作品で、コップ一杯の水を持ってエベレストに登り、頂上でできるだけ多く残すことを目指すゲームです。',
+        'Luuk です。ゲーム・ウェブ開発者で、アムステルダム大学で哲学を学んでいます。ゲームは設計や技術面からグラフィック、3D モデル、音楽まで、最初から最後まで自分でつくっています。現在は『<a href="%base%whoball/">Whoball</a>』を開発しています。カントリーボールでいっぱいの地球儀で遊ぶ、毎日の地理ゲームです。画面から離れているときは、ボルダリングを楽しんでいます。',
         'ゲームの共同制作、フリーランスのウェブ案件、インターンシップのお話を歓迎しています。ゲームや哲学についてただ話したいだけでも、お気軽に<a href="mailto:luuknoverraz@gmail.com">メール</a>をください。',
       ],
     },
@@ -1741,17 +1741,17 @@ export const copy: Record<Lang, Copy> = {
     projectLabels: { date: '时间', role: '职责', tools: '工具', link: '试玩' },
     labelSuffix: '：',
     projects: {
-      'everest-half-full': {
-        name: 'Everest Half Full',
-        slogan: '端着一杯水登上珠穆朗玛峰',
-        duration: '2026 年 9 月至今 · 开发中',
+      'whoball': {
+        name: 'Whoball',
+        slogan: '在满是国家球的地球仪上玩的每日地理游戏',
+        duration: '2026 年 12 月至今 · 开发中',
         role: '独立开发',
-        tools: 'Godot 4',
+        tools: 'TypeScript, Three.js, Cloudflare Workers',
         paragraphs: [
-          '一座山，一杯水，登顶时能剩多少算多少。《Everest Half Full》是一款第一人称登山游戏，讲的是把一件没必要的东西带到一个不讲道理的地方。',
-          '难的是移动。一步迈得太急、一次落地太重，或是裸露山脊上的一阵风，都会让水洒出杯沿。中途没有续杯，洒了就是洒了。杯子空了，这次挑战也不会结束；问题只在于你能带上去多少。',
-          '山体的形状取自珠峰地区的高程数据，画面是刻意保持简洁的低多边形风格，配上流动的天空和会随每一步晃动的水。没有标记好的路线：从大本营出发，你得自己找路上山。',
-          '这是我迄今为止规模最大的游戏。我一个人用 Godot 4 开发，面向 PC 平台，目前正在为封闭测试做准备。发售日期尚未确定。',
+          '《Whoball》是一组地理游戏，舞台是一个满是国家球的 3D 地球仪。国家球是披着本国国旗的圆滚滚的小角色。在 Rare finds 中，你每天会遇到五道题，比如“说出一个非洲国家”。答对就能得分，而且答案越冷门，得分越高。',
+          '在 Who’s that ball? 中，有一个球藏在地球仪上。你用自己的话提问，它只回答“是”或“不是”，所有不可能的球都会倒下。一个专为这款游戏制作的小型神经网络会弄清你的意思，并且完全在你自己的设备上运行。',
+          'Hot Ball 是派对游戏：二到八人玩的“烫手山芋”，可以围着同一块屏幕，也可以通过链接各用各的设备。答对了就能把 Hot Ball 传出去，但没人知道它什么时候会爆炸。',
+          '我用 TypeScript 和 Three.js 开发《Whoball》。它目前尚未公开：会先以免费网站的形式推出，随后推出 iPhone 和 Android 应用。',
         ],
       },
       'your-honor-wtf': {
@@ -1988,7 +1988,7 @@ export const copy: Record<Lang, Copy> = {
     about: {
       title: '关于我',
       paragraphs: [
-        '我是 Luuk，游戏和网页开发者，也是阿姆斯特丹大学的哲学系学生。我的游戏从头到尾都由我自己完成，从设计和技术到画面、3D 模型，甚至音乐。我自己很喜欢抱石，它也给了我制作《<a href="%base%everest-half-full/">Everest Half Full</a>》的灵感。这是我迄今为止规模最大的游戏：你要端着一杯水登上珠穆朗玛峰，尽量让水在山顶时还剩得多一些。',
+        '我是 Luuk，游戏和网页开发者，也是阿姆斯特丹大学的哲学系学生。我的游戏从头到尾都由我自己完成，从设计和技术到画面、3D 模型，甚至音乐。目前我正在制作《<a href="%base%whoball/">Whoball</a>》：在满是国家球的地球仪上玩的每日地理游戏。离开屏幕时，我很喜欢抱石。',
         '我欢迎游戏合作、自由职业的网页项目和实习机会。即使只是想聊聊游戏或哲学，也欢迎给我发<a href="mailto:luuknoverraz@gmail.com">邮件</a>。',
       ],
     },

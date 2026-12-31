@@ -50,6 +50,14 @@ export default defineConfig({
     '/magmaroni/': '/#work',
     '/en/de-streng/': '/en/#work',
     '/en/magmaroni/': '/en/#work',
+    // Everest Half Full is off the site for now (it is in the git history).
+    '/everest-half-full/': '/#work',
+    '/en/everest-half-full/': '/en/#work',
+    '/de/everest-half-full/': '/de/#work',
+    '/es/everest-half-full/': '/es/#work',
+    '/fr/everest-half-full/': '/fr/#work',
+    '/ja/everest-half-full/': '/ja/#work',
+    '/zh/everest-half-full/': '/zh/#work',
   },
   integrations: [
     // Lists every page for search engines; the per-page <link rel="alternate">
