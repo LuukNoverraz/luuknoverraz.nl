@@ -120,13 +120,13 @@ export const copy: Record<Lang, Copy> = {
     projects: {
       'whoball': {
         name: 'Whoball',
-        slogan: 'Dagelijkse aardrijkskundespellen op een wereldbol vol countryballs',
+        slogan: 'Dagelijkse topografiespellen op een wereldbol vol countryballs',
         duration: 'december 2026 – heden · in ontwikkeling',
         role: 'Solo-ontwikkelaar',
         tools: 'TypeScript, Three.js, Cloudflare Workers',
         link: 'https://whoball.io/',
         paragraphs: [
-          'Whoball is een verzameling aardrijkskundespellen op een 3D-wereldbol vol countryballs: ronde poppetjes met de vlag van hun land. In Rare finds krijg je elke dag vijf vragen, zoals “Noem een land in Afrika”. Elk goed antwoord levert punten op, en hoe minder bekend je antwoord, hoe meer.',
+          'Whoball is een verzameling topografiespellen op een 3D-wereldbol vol countryballs: ronde poppetjes met de vlag van hun land. In Rare finds krijg je elke dag vijf vragen, zoals “Noem een land in Afrika”. Elk goed antwoord levert punten op, en hoe minder bekend je antwoord, hoe meer.',
           'In Who’s that ball? verstopt één bal zich op de wereldbol. Je stelt vragen in je eigen woorden, de bal zegt alleen ja of nee, en elke bal die het niet kan zijn valt om. Een klein neuraal netwerk, speciaal voor dit spel gemaakt, zoekt uit wat je bedoelt. Het draait helemaal op je eigen apparaat.',
           'Hot Ball is het partyspel: een hete aardappel voor twee tot acht spelers, samen rond één scherm of ieder op een eigen apparaat via een link. Met een goed antwoord geef je de Hot Ball door, en niemand weet wanneer hij ontploft.',
           'Ik maak Whoball met TypeScript en Three.js. Je speelt het gratis in je browser op <a href="https://whoball.io/">whoball.io</a>. Apps voor iPhone en Android zijn in de maak.',
@@ -366,7 +366,7 @@ export const copy: Record<Lang, Copy> = {
     about: {
       title: 'Over mij',
       paragraphs: [
-        'Ik ben Luuk, game- en webontwikkelaar en student filosofie aan de UvA. Mijn games maak ik van begin tot eind zelf, van het ontwerp en de techniek tot de graphics, 3D-modellen en zelfs de muziek. Nu werk ik aan <a href="%base%whoball/">Whoball</a>: dagelijkse aardrijkskundespellen op een wereldbol vol countryballs. Als ik niet achter een scherm zit, boulder ik graag.',
+        'Ik ben Luuk, game- en webontwikkelaar en student filosofie aan de UvA. Mijn games maak ik van begin tot eind zelf, van het ontwerp en de techniek tot de graphics, 3D-modellen en zelfs de muziek. Nu werk ik aan <a href="%base%whoball/">Whoball</a>: dagelijkse topografiespellen op een wereldbol vol countryballs. Als ik niet achter een scherm zit, boulder ik graag.',
         'Ik sta open voor samenwerkingen aan games, freelance webprojecten en stages. Stuur gerust een <a href="mailto:luuknoverraz@gmail.com">mail</a>, ook als je gewoon wilt praten over games of filosofie.',
       ],
     },
